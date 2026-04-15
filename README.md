@@ -1,10 +1,4 @@
-# 👋 Yo, I'm Harsh Raj
-
-<p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMWo4ZHFidGlhcmRxZDNrY3lyMHRqemJubWI0bjE3eDdrdjFpa243YiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/en92eTWE5SLUXyBjQR/giphy.gif" width="300"/>
-</p>
-
----
+# 👋 Hi, I'm Harsh Raj
 
 ## ⚡ About Me
 
